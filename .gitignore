@@ -8,3 +8,5 @@ venv/
 vectorstore/faiss_index/
 uploads/
 *.log
+vectorstore/chroma/
+vectorstore/chunks.json
